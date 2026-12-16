@@ -1,0 +1,24 @@
+[project]
+name = "pacman"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "mazegenerator",
+]
+
+[dependency-groups]
+dev = [
+    "flake8>=7.5.0",
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+]
+
+[tool.uv.sources]
+mazegenerator = { path = "vendor/mazegenerator-2.1.0-py3-none-any.whl" }
+
+[tool.mypy]
+python_version = "3.12"
+exclude = '(^|/)(\.venv|vendor|build|dist)/'
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

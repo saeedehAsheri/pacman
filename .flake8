@@ -1,0 +1,9 @@
+[flake8]
+exclude =
+    .git,
+    .venv,
+    __pycache__,
+    vendor,
+    build,
+    dist
+max-line-length = 79
