@@ -1,0 +1,31 @@
+{
+    # General game settings
+    "lives": 3,
+    "seed": 42,
+    "highscore_filename": "highscores.json",
+
+    # Scoring
+    "points_per_pacgum": 10,
+    "points_per_super_pacgum": 50,
+    "points_per_ghost": 200,
+
+    # Level settings
+    "pacgum": 42,
+    "level_max_time": 90,
+    "frightened_time": 7,
+    "ghost_respawn_time": 5,
+
+    # Maze dimensions
+    "levels": [
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15},
+        {"width": 15, "height": 15}
+    ]
+}
