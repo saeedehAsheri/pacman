@@ -29,4 +29,5 @@ lint-strict:
 	uv run mypy . --strict
 
 test:
-	uv run pytest
+	test:
+	uv run python -m pytest
